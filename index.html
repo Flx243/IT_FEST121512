@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>InformaticsDojo</title>
+<link rel="stylesheet" href="style.css"><script defer src="questions.js"></script><script defer src="languages.js"></script><script defer src="examples.js"></script><script defer src="lab.js"></script><script defer src="profiles.js"></script><script defer src="coach.js"></script><script defer src="gemini.js"></script><script defer src="mascot.js"></script><script defer src="topics.js"></script><script defer src="sections.js"></script><script defer src="topic-detail.js"></script><script defer src="app.js"></script><script defer src="advanced.js"></script></head>
+<body><aside class="dojo-nav"><div class="brand"><span class="glyph" aria-hidden="true">›_</span>Informatics<b>Dojo</b></div><nav><button id="dojoHome" data-t="back"></button><button id="dojoCoach" data-t="guide"></button><button id="dojoChat" data-t="aiName"></button><button id="dojoAdvanced">✦ Dojo Studio</button></nav></aside><header><div class="wrap bar"><div class="brand"><span class="glyph" aria-hidden="true">›_</span>Informatics<b>Dojo</b></div>
+<div class="controls"><button id="profileButton" class="mark"></button><span class="profile-stat" id="streakCount" title="Ежедневная серия"></span><span class="profile-stat" id="xpCount" title="Опыт"></span><button id="openChat" class="mark chat-launch" data-t="aiName"></button><label><span data-t="language"></span><select id="language"><option value="ru" lang="ru">Русский</option><option value="en" lang="en">English</option><option value="kk" lang="kk">Қазақша</option></select></label>
+<label><span data-t="code"></span><select id="syntax"><option>Python</option><option>C++</option><option>JavaScript</option></select></label>
+<label><span data-t="zoom"></span><select id="zoom"><option>100%</option><option>125%</option><option>150%</option><option>175%</option><option>200%</option></select></label>
+<button class="vision" id="vision" aria-pressed="false"><span aria-hidden="true">◐</span> <span data-t="vision"></span></button></div></div></header>
+<main class="wrap"><div id="catalog"><section class="hero"><div class="intro"><div class="eyebrow">InformaticsDojo</div><h1 data-t="heading"></h1><p data-t="intro"></p></div><canvas id="art" aria-hidden="true"></canvas><div class="dojo-symbol" aria-hidden="true"></div></section>
+<div class="sectionbar"><h2 id="levelHeading" tabindex="-1" data-t="heading2"></h2><button class="mark" id="savedStart" hidden></button></div><div class="tracks" id="levels"></div><section class="coach-card" id="catalogCoach"></section><section id="dojoTopics"></section><section id="advancedHome" class="coach-card"></section><section class="coach-card" id="dojoTutor"></section><section class="coach-card" id="dojoMascot"></section></div>
+<section id="advancedPage" hidden class="coach-card"></section><section id="practice" hidden><nav class="practice-nav"><button class="secondary" id="back" data-t="back"></button><span class="mini" id="trackName"></span></nav><div class="layout"><section class="card"><div class="cap"><strong><span aria-hidden="true">›_</span><span data-t="workspace"></span></strong><span class="tag" id="round"></span></div><div class="inside" id="task"></div></section>
+<aside class="side"><section class="card sidepanel"><h2 class="sidehead" data-t="map"></h2><div id="map"></div></section><section class="card sidepanel"><h2 class="sidehead" data-t="progress"></h2><div id="progress"></div></section></aside></div></section>
+<footer><span>InformaticsDojo</span><span>Co-Pilot 2026</span></footer></main>
+<dialog id="topicDialog" aria-labelledby="topicTitle"><h2 id="topicTitle"></h2><div class="pose-list"><button id="topicTasks" class="mark">Задачи</button><button id="topicDocs" class="mark">Документация</button></div><div id="topicBody"></div><form method="dialog"><button class="secondary">Закрыть</button></form></dialog><dialog id="profileDialog" aria-labelledby="profileTitle"><h2 id="profileTitle">Аккаунт</h2><p>Аккаунт и прогресс хранятся в этом браузере.</p>
+<nav id="authNav" class="pose-list"><button class="mark" id="loginTab">Вход</button><button class="mark" id="registerTab">Регистрация</button></nav>
+<form id="authForm"><label>Логин<input name="login" autocomplete="username" maxlength="36" required></label><label>Пароль<input name="password" type="password" maxlength="256" autocomplete="current-password" required></label><label id="repeatLabel">Повтори пароль<input name="repeat" type="password" maxlength="256" autocomplete="new-password"></label><button class="primary" id="authSubmit">Войти</button></form>
+<p id="profileError" role="status" aria-live="polite"></p><button id="logout" class="secondary" hidden>Выйти из аккаунта</button><form method="dialog"><button class="secondary">Закрыть</button></form></dialog><dialog id="courseDialog" aria-labelledby="courseTitle"><h2 id="courseTitle"></h2><div class="course-list"></div><form method="dialog"><button class="close-course secondary"></button></form></dialog><dialog id="dojoIntro" aria-labelledby="introTitle"></dialog><dialog id="chatDialog" aria-labelledby="chatTitle">
+  <div class="chat-head"><div><small>Gemini · InformaticsDojo</small><h2 id="chatTitle" data-t="aiName"></h2></div><button id="closeChat" class="mark" data-t="aiClose"></button></div>
+  <div id="chatContext" class="chat-context"></div>
+  <div id="chatLog" role="log" aria-live="polite"></div>
+  <form id="chatForm"><label for="chatInput" data-t="aiQuestion"></label><textarea id="chatInput" rows="3" maxlength="1800"></textarea>
+  <div class="chat-actions"><button type="button" id="chatIdea" class="mark"></button><button type="button" id="chatMic" class="mark">🎙</button><button type="button" id="chatVoice" class="mark" aria-pressed="false">🔊</button><button type="submit" id="chatSend" class="primary" data-t="aiSend"></button></div>
+  <p id="chatStatus" role="status"></p></form>
+</dialog></body></html>
+
+
+
+
+
+
+
