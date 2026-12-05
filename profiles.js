@@ -1,4 +1,4 @@
-﻿'use strict';
+'use strict';
 function profileRead(key,fallback){
  try{return JSON.parse(localStorage.getItem(key))??fallback}catch{return fallback}
 }
@@ -18,7 +18,7 @@ function markVisit(now=new Date()){
 }
 function paintProfile(){
  markVisit();
- el('profileButton').textContent=currentProfile?.name||'Войти';
+ el('profileButton').textContent=currentProfile?.name||ui('Войти');
  el('streakCount').textContent='🔥 '+studyLog.streak;
  el('xpCount').textContent=studyLog.solved.length*10+' XP';
 }
@@ -47,42 +47,42 @@ function startProfiles(){
   el('repeatLabel').hidden=!signup&&!legacy;fields.repeat.required=signup||legacy;
   fields.password.autocomplete=signup||legacy?'new-password':'current-password';
   fields.login.readOnly=legacy;if(legacy)fields.login.value=currentProfile.name;
-  el('authSubmit').textContent=legacy?'Сохранить пароль':signup?'Зарегистрироваться':'Войти';
-  if(legacy)status.textContent='Задай пароль для прежнего профиля. Твой прогресс сохранится.';
-  if(value==='signed')status.textContent='Выполнен вход: '+currentProfile.name;
+  el('authSubmit').textContent=legacy?ui('Сохранить пароль'):signup?ui('Зарегистрироваться'):ui('Войти');
+  if(legacy)status.textContent=ui('Задай пароль для прежнего профиля. Твой прогресс сохранится.');
+  if(value==='signed')status.textContent=ui('Выполнен вход: ')+currentProfile.name;
  }
  function enter(id){localStorage.setItem('dojo.activeProfile',JSON.stringify(id));location.reload()}
  el('loginTab').onclick=()=>modeTo('login');el('registerTab').onclick=()=>modeTo('register');
  el('profileButton').onclick=()=>{modeTo(currentProfile?(currentProfile.hash?'signed':'upgrade'):'login');dialog.showModal()};
  el('logout').onclick=()=>enter('guest');
- fields.login.oninput=()=>{status.textContent=mode==='register'&&find(profileRead('dojo.accounts',[]),fields.login.value)?'Этот логин уже занят.':''};
+ fields.login.oninput=()=>{status.textContent=mode==='register'&&find(profileRead('dojo.accounts',[]),fields.login.value)?ui('Этот логин уже занят.'):''};
  form.onsubmit=async e=>{
   e.preventDefault();if(el('authSubmit').disabled)return;
   const name=fields.login.value.trim(),password=fields.password.value,operation=mode;
-  if(!name){status.textContent='Введите логин.';return}
+  if(!name){status.textContent=ui('Введите логин.');return}
   el('authSubmit').disabled=true;
   async function submit(){
    const list=profileRead('dojo.accounts',[]),account=find(list,name);
    if(operation==='login'&&account&&!account.hash){
     fields.repeat.required=true;el('repeatLabel').hidden=false;fields.password.autocomplete='new-password';
-    if(!fields.repeat.value){status.textContent='Это прежний локальный профиль. Для первого входа задай и повтори новый пароль.';return}
+    if(!fields.repeat.value){status.textContent=ui('Это прежний профиль. Для первого входа задай и повтори новый пароль.');return}
    }else if(operation==='login'){
-    if(!account||await passwordDigest(password,account.salt)!==account.hash){status.textContent='Неверный логин или пароль.';return}
+    if(!account||await passwordDigest(password,account.salt)!==account.hash){status.textContent=ui('Неверный логин или пароль.');return}
     enter(account.id);return;
    }
-   if(operation==='register'&&account){status.textContent='Этот логин уже занят.';return}
-   if(password.length<8){status.textContent='Используй пароль длиной от 8 символов.';return}
-   if(password!==fields.repeat.value){status.textContent='Пароли не совпадают.';return}
+   if(operation==='register'&&account){status.textContent=ui('Этот логин уже занят.');return}
+   if(password.length<8){status.textContent=ui('Используй пароль длиной от 8 символов.');return}
+   if(password!==fields.repeat.value){status.textContent=ui('Пароли не совпадают.');return}
    const salt=btoa(String.fromCharCode(...crypto.getRandomValues(new Uint8Array(16))));
    const hash=await passwordDigest(password,salt);
    const updated={name,id:account?.id||crypto.randomUUID(),salt,hash};
    const latest=profileRead('dojo.accounts',[]),match=find(latest,name);
-   if(match&&(operation==='register'||match.hash)){status.textContent='Этот логин уже занят.';return}
+   if(match&&(operation==='register'||match.hash)){status.textContent=ui('Этот логин уже занят.');return}
    localStorage.setItem('dojo.accounts',JSON.stringify([...latest.filter(p=>p.id!==updated.id),updated]));
    enter(updated.id);
   }
   try{if(navigator.locks)await navigator.locks.request('dojo-account-write',submit);else await submit()}
-  catch{status.textContent='Не удалось сохранить или открыть аккаунт в этом браузере.'}
+  catch{status.textContent=ui('Не удалось сохранить или открыть аккаунт в этом браузере.')}
   finally{el('authSubmit').disabled=false}
  };
 }

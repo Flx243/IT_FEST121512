@@ -20,7 +20,7 @@ const tracks={easy:[0,1,2],extra:[3,4],medium:[5,6,7,8,9],hard:[10,11,12,13,14],
 let active=null;
 const t=key=>copy[key][['ru','en','kk'].indexOf(pref.language)];
 function card(id) {
-  const q=questions[id]; if(q.localized)return {...q,...q.localized[pref.language]};
+  const q=questions[id]; if(q.topicTranslation){const [en,kk,enWhy,kkWhy]=q.topicTranslation;return {...q,topic:t('topic'+q.topicGroup),question:pref.language==='en'?en:pref.language==='kk'?kk:q.question,why:pref.language==='en'?enWhy:pref.language==='kk'?kkWhy:q.why,options:q.options.map(ui),display:ui(q.display)};} if(q.localized)return {...q,...q.localized[pref.language]};
   if(pref.language==='ru') {
     const notes={9:' Индексы с нуля, обе границы включительны.',11:' Можно шагнуть на одну или две ступени и перепрыгнуть закрытую.',12:' Граф направленный.',13:' Можно пропускать элементы, сохраняя порядок.',14:' Вместимость — 7 кг. В каждой паре указаны вес в килограммах и ценность в очках. Каждый предмет доступен один раз.'};
     return {...q,question:q.question+(notes[id]||'')};
@@ -35,7 +35,7 @@ function applySettings(){
   document.documentElement.style.setProperty('--size',parseInt(pref.zoom)/100);
   document.body.classList.toggle('accessible',pref.vision);
   el('vision').setAttribute('aria-pressed',String(pref.vision));
-  document.title='InformaticsDojo · '+t('heading');
+  document.title='BitBushido · '+t('heading');
   document.querySelectorAll('[data-t]').forEach(node=>node.textContent=t(node.dataset.t));
   active?render():buildCatalog();
 }
@@ -130,6 +130,7 @@ function render(){
   el('task').innerHTML='<div class="qhead"><div class="kicker">'+t('question')+' '+(index+1)+' / '+r.ids.length+' · '+q.topic+'</div><button id="bookmark" class="mark"></button></div><h2 id="title" tabindex="-1">'+q.question+'</h2><div class="editor"><div class="filetab">● &nbsp; '+(q.display?q.topic:({Python:'main.py','C++':'main.cpp',JavaScript:'main.js'})[pref.syntax])+'</div><pre class="code"><code>'+escapeHtml(snippet(id,pref.syntax,q.options))+'</code></pre></div><div class="opts" role="radiogroup" aria-labelledby="title">'+q.options.map((o,i)=>'<label class="option"><input type="radio" name="answer" value="'+i+'" '+(r.selection===i?'checked ':'')+(r.locked?'disabled':'')+'><span>'+o+'</span></label>').join('')+'</div>'+
     (r.locked?'<div id="response" tabindex="-1" class="feedback '+(right?'':'wrong')+'"><b>'+t(right?'correct':'wrong')+'. </b>'+(!right?t('answer')+' — '+q.options[q.key]+'. ':'')+q.why+'</div>':'')+
     '<button id="act" class="primary" '+(r.selection===null?'disabled':'')+'>'+t(r.locked?(index===r.ids.length-1?'show':'next'):'check')+'</button><small class="source">'+(q.source?t('source')+' · <a target="_blank" rel="noopener" href="'+q.source[1]+'">'+q.source[0]+'</a>':id<3?t('case')+' · Co-Pilot 2026':t('original')+' · AlgoLab')+'</small>';
+  if(!r.locked){const companion=document.createElement('div');companion.className='bit-practice-guide';companion.innerHTML=getDojoByteSVG('thinking',{scene:'practice'});el('task').querySelector('.qhead').prepend(companion);}
   showBookmark(id);el('bookmark').onclick=()=>toggleBookmark(id);
   if(!r.locked)mountHints(id,r);
   if(r.locked){
@@ -145,6 +146,7 @@ function render(){
     markAnswer(q.key,'correct','✓');
     if(!right)markAnswer(r.selection,'wrong','×');
   }
+  if(r.locked) bitFeedback(el('response'),right);
   if(r.locked && id<3) mountLab(id,q,r);
   document.querySelectorAll('[name=answer]').forEach(input=>input.onchange=()=>{r.selection=Number(input.value);el('act').disabled=false});
   el('act').onclick=r.locked?next:submit;

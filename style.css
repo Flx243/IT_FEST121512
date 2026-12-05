@@ -1,4 +1,4 @@
-﻿
+
 :root{color-scheme:dark;--bg:#0e110f;--panel:#181c19;--line:#343b34;--muted:#a2aea3;--acid:#bdff68;--mono:"Cascadia Mono",Consolas,monospace}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:#f1f3ed;font:1rem/1.5 "Segoe UI",Arial,sans-serif}button,input{font:inherit}button{cursor:pointer}button:focus-visible,a:focus-visible,input:focus-visible{outline:0.1875rem solid white;outline-offset:0.25rem}header{border-bottom:0.0625rem solid var(--line);background:#121512}.wrap{max-width:76.25rem;margin:auto;padding:0 clamp(1rem,4vw,3.75rem)}.bar{height:4.1875rem;display:flex;align-items:center;justify-content:space-between}.brand{font:800 1.4375rem var(--mono);letter-spacing:-1.5px}.brand b{color:var(--acid)}.glyph{display:inline-grid;place-items:center;background:var(--acid);color:#16230d;width:2.0625rem;height:2rem;border-radius:0.3125rem;margin-right:0.625rem;font:900 1.3125rem var(--mono)}.meta,.eyebrow,.tag,.mini,footer{font:0.8125rem/1.5 var(--mono)}.meta,.mini,footer{color:var(--muted)}.hero{min-height:13.8125rem;display:flex;align-items:center;position:relative;isolation:isolate;overflow:hidden}.intro{z-index:1;padding:1.6875rem 0;max-width:70%}.eyebrow{color:var(--acid);letter-spacing:1.2px}.hero h1{font-size:clamp(2.125rem,4vw,3.625rem);line-height:1.04;letter-spacing:-2.5px;margin:0.8125rem 0 0.5625rem}.hero p{margin:0;color:#b4c0b3}.hero canvas{position:absolute;right:0;width:36%;height:100%;z-index:-1}.layout{display:grid;grid-template-columns:minmax(0,1.95fr) minmax(15rem,1fr);gap:1.125rem;align-items:start}.card{border:0.0625rem solid var(--line);border-radius:0.8125rem;background:var(--panel);overflow:hidden}.cap{display:flex;align-items:center;justify-content:space-between;padding:0.9375rem 1.4375rem;border-bottom:0.0625rem solid var(--line);gap:0.5rem}.cap strong{font:600 0.9375rem var(--mono)}.cap strong span{color:var(--acid);margin-right:0.5625rem}.tag{border:0.0625rem solid #51683c;color:var(--acid);border-radius:0.25rem;padding:0.125rem 0.4375rem;background:#25301f}.inside{padding:clamp(1.0625rem,2.5vw,1.875rem)}.kicker{color:var(--muted);font:0.875rem var(--mono)}h2{font-size:clamp(1.4375rem,2.5vw,1.9375rem);line-height:1.2;letter-spacing:-.9px;margin:0.75rem 0 1.1875rem}.code{background:#0d100e;border:0.0625rem solid #313932;border-radius:0.4375rem;padding:0.8125rem 1.0625rem;font:1rem/1.55 var(--mono);margin-bottom:1.25rem;color:#dadfd7}.num{color:#899489;margin-right:1.25rem}.val{color:var(--acid)}.opts{display:flex;gap:0.5625rem;flex-wrap:wrap}.option{position:relative;flex:1;min-width:4.5rem;cursor:pointer}.option input{position:absolute;opacity:0}.option span{display:flex;justify-content:center;align-items:center;gap:0.5625rem;min-height:2.8125rem;border:0.0625rem solid #485047;border-radius:0.375rem;font:1.0625rem var(--mono)}.option span:before{content:"";width:0.75rem;height:0.75rem;border-radius:50%;border:0.0625rem solid #859382}.option input:checked+span{background:#26351f;border-color:var(--acid);color:var(--acid)}.option input:checked+span:before{background:var(--acid);box-shadow:inset 0 0 0 0.1875rem #26351f}.option input:focus-visible+span{outline:0.125rem solid white}.primary{background:var(--acid);color:#14210b;border:0;border-radius:0.375rem;font-weight:700;padding:0.6875rem 1.375rem;margin-top:1.125rem}.primary:disabled{background:#343d31;color:#afb9a9;cursor:default}.primary:not(:disabled):hover{background:#d0ff97}.side{display:grid;gap:0.875rem}.sidepanel{padding:1.1875rem 1.375rem}.sidehead{margin:0 0 0.875rem;font:600 1.0625rem var(--mono)}.row,.stat{display:flex;align-items:center;justify-content:space-between;gap:0.5rem}.row{padding:0.5625rem 0;border-top:0.0625rem solid var(--line)}.idx{color:#9ba599;font:0.8125rem var(--mono);margin-right:0.625rem}.row.current{color:var(--acid)}.stat{margin-bottom:0.5rem;color:#c5cfc3}.meter{height:0.375rem;display:flex;gap:0.25rem;margin-bottom:1rem}.meter i{background:#394039;flex:1;border-radius:0.125rem}.meter .done{background:var(--acid)}.feedback{padding:0.625rem 0.875rem;border-left:0.1875rem solid var(--acid);background:#212b1e;margin:1rem 0 0}.feedback.wrong{border-color:#f1b97a}.result{font:700 3.625rem var(--mono);color:var(--acid)}.history{margin:0.75rem 0;padding:0;list-style:none}.history li{border-bottom:0.0625rem solid var(--line);padding:0.4375rem 0;display:flex;justify-content:space-between}.secondary{border:0.0625rem solid var(--line);background:transparent;color:#e0e6dd;padding:0.625rem 0.875rem;border-radius:0.375rem;margin:0.625rem 0.5rem 0 0}.actions{display:flex;align-items:baseline;flex-wrap:wrap;gap:0.5rem}footer{display:flex;justify-content:space-between;margin:1.8125rem 0 1.125rem;padding-top:1rem;border-top:0.0625rem solid var(--line)}@media(max-width:47.5rem){.layout{grid-template-columns:1fr}.hero{min-height:10.9375rem}.hero canvas{opacity:.65;width:34%}.side{grid-template-columns:1fr 1fr}.hero h1{max-width:15ch}.intro{max-width:76%}}@media(max-width:31.875rem){.side{grid-template-columns:1fr}.bar{height:3.5rem}.meta{font-size:0.75rem}.hero canvas{width:30%;opacity:.55}.hero p{font-size:0.9375rem}.cap{padding:0.8125rem 1rem}footer{gap:0.625rem;flex-wrap:wrap}}
 
 [hidden]{display:none!important}
@@ -142,3 +142,188 @@ body.accessible :is(.dojo-symbol,.poster,.topic-tile i,canvas){display:none!impo
 body.accessible *{animation:none!important;transition:none!important}body.accessible a{color:#8eeaff;text-decoration:underline}
 /* Dojo Studio: matches the existing white/purple visual system. */
 #advancedPage{margin-top:1.5rem;min-width:0;border-left-width:1px;padding:clamp(.8rem,2vw,1.6rem)}.studio-tabs,.studio-controls{display:flex;gap:.55rem;align-items:center;flex-wrap:wrap;margin:.8rem 0}.studio-tabs{border-bottom:1px solid var(--line);padding-bottom:.8rem}.studio-tabs button[aria-pressed=true],#chatVoice[aria-pressed=true]{background:#7c3aed;color:white;border-color:#7c3aed}.studio-controls button,.studio-controls .primary,.studio-controls .secondary{margin:0}.studio-controls label{display:flex;gap:.35rem;align-items:center;flex-wrap:wrap}.studio-controls input:not([type=range]),.studio-controls select{max-width:100%;padding:.4rem;border:1px solid #d8c9f3;border-radius:.5rem}.studio-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,12rem),1fr));gap:.75rem;margin:1rem 0}.studio-tile{display:grid;gap:.45rem;align-content:start;padding:1rem;border:1px solid var(--line);border-radius:1rem;background:var(--panel);min-width:0}.studio-tile strong{font-size:1.5rem;color:#7c3aed}.studio-tile progress,#advancedPage progress{width:100%;accent-color:#7c3aed}.studio-tile small{color:var(--muted)}.studio-note{padding:.8rem 1rem;background:#f3e8ff;border:1px solid #ddd0fb;border-radius:.8rem;margin:.8rem 0;color:#352064}.studio-bars{height:220px;display:flex;align-items:flex-end;gap:.4rem;justify-content:center;padding:12px 8px 24px;background:#f7f4ff;border-radius:1rem;overflow-x:auto}.studio-bar{min-width:20px;flex:1;max-width:64px;color:white;border-radius:7px 7px 0 0;display:grid;align-content:start;justify-items:center;position:relative;padding-top:5px;transition:height .2s}.studio-bar small{position:absolute;bottom:-20px;color:#475569}.studio-editor{width:100%;font:1rem/1.55 var(--mono);background:#151325;color:#f0eafa;border:1px solid #7c3aed;border-radius:.8rem;padding:1rem;resize:vertical}.studio-table{overflow:auto;max-height:25rem}.studio-table table{border-collapse:collapse;font-size:.82rem}.studio-table td,.studio-table th{padding:.65rem;border:1px solid var(--line);text-align:center;white-space:nowrap}.studio-block{display:flex;justify-content:space-between;align-items:center;border:1px solid #c4b5fd;border-radius:.6rem;padding:.6rem .8rem;margin:.4rem 0;background:#ede9fe;color:#352064}.accessible :is(.studio-note,.studio-bar,.studio-block,.studio-table td,.studio-tile,.studio-bars){background:#080808!important;color:white!important;border:1px solid white}.accessible .studio-tile strong{color:white}
+
+/* Readable code in the standard theme; keep high-contrast accessibility mode. */
+body:not(.accessible) :is(.code,.editor,.trace-code,.studio-editor,.bubble pre){background:#f8fafc;color:#000;opacity:1;}
+body:not(.accessible) :is(.code code,.trace-line code,.bubble code){color:#000;opacity:1;}
+body:not(.accessible) .filetab{background:#e9e5f2;color:#111827;border-color:#d4cde2;}
+body:not(.accessible) .trace-line.current{background:#e9ddff;border-color:#7c3aed;}
+body:not(.accessible) .trace-line span{color:#475569;}
+#genNext[hidden]{display:none;}
+/* Lightweight transitions; preserve accessibility and avoid layout animation. */
+@media(prefers-reduced-motion:no-preference){
+ html{scroll-behavior:smooth}
+ button,.topic-tile,.track,.studio-tile{transition:background-color .18s ease,color .18s ease,border-color .18s ease,box-shadow .18s ease,transform .18s ease}
+ button:not(:disabled):active{transform:scale(.98)}
+ @media(hover:hover){.topic-tile:hover,.track:hover{transform:translateY(-2px)}}
+ #catalog:not([hidden]),#practice:not([hidden]),#advancedPage:not([hidden]),dialog[open]{animation:dojo-enter .2s ease-out}
+ @keyframes dojo-enter{from{opacity:0;transform:translateY(5px)}to{opacity:1;transform:translateY(0)}}
+ .studio-bar{transition:height .22s ease,background-color .18s ease}
+}
+body.accessible{scroll-behavior:auto}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+
+/* BitBushido cyber-night theme */
+:root{color-scheme:dark;--bg:#0b1220;--panel:#142135;--line:#344a68;--muted:#a6b7cf;--acid:#28ddec}
+body:not(.accessible){background:radial-gradient(ellipse at 85% 0,#202044 0,transparent 42%),#0b1220;color:#eef5ff}
+body:not(.accessible) :is(header,.dojo-nav){background:#101b2c;border-color:#344a68}
+.bit-logo{width:2.7rem;height:2.7rem;object-fit:contain;border-radius:.5rem}.brand{display:flex;align-items:center;gap:.45rem;color:#f1f5ff!important;font-weight:850;letter-spacing:.045em}.brand b{background:linear-gradient(100deg,#21e1ef,#a78bfa);background-clip:text;color:transparent}
+body:not(.accessible) :is(.card,.coach-card,dialog,#dojoIntro,#chatDialog,.studio-tile,.sidepanel){background:linear-gradient(145deg,#17253b,#111c2d);color:#eef5ff;border-color:#3b5271;box-shadow:0 8px 26px #0003}
+body:not(.accessible) .hero{background:radial-gradient(ellipse at 85% 50%,#27356a,transparent 50%),linear-gradient(120deg,#14243b,#121b30);border-color:#3b5271;min-height:16rem}
+body:not(.accessible) .hero .eyebrow{background:#152c41;color:#67e8f9;border-color:#376077}.hero .dojo-symbol{filter:drop-shadow(0 0 14px #21dbe855);right:7%;width:clamp(8rem,22vw,15rem)}
+body:not(.accessible) :is(p,small,label,.mini,.stat,.source,.kicker,.coach-card p,.chat-context,#chatStatus,.trace-state small,.lab p,.studio-bar small,.chat-head small){color:#bacbe0}
+body:not(.accessible) :is(h1,h2,h3,strong,.track-name){color:#f1f6ff}body:not(.accessible) :is(.eyebrow,.coach-hints strong,.lab summary,.studio-tile strong){color:#67e8f9}
+body:not(.accessible) :is(.dojo-nav button,.mark,.secondary,.vision,select,input:not([type=radio]):not([type=checkbox]):not([type=color]),textarea,.option span,.survey-choice,.course-list button){background:#18283d;color:#eef5ff;border:1px solid #405777}
+body:not(.accessible) :is(button.mark,button.secondary,.dojo-nav button,.course-list button,select,summary,.option span):hover{background:#233958;color:#fff;border-color:#42dbea}
+body:not(.accessible) :is(button[aria-pressed=true],.option input:checked+span,.survey-choice:has(input:checked),.row.current){background:linear-gradient(110deg,#174355,#3d2868);color:#fff;border-color:#49dbed;box-shadow:inset 0 0 0 1px #49dbed33}
+body:not(.accessible) :is(.primary,.chat-launch){background:linear-gradient(110deg,#28ddec,#a78bfa);color:#081423;border:1px solid #72e9ff;font-weight:750}body:not(.accessible) .primary:not(:disabled):hover{background:linear-gradient(110deg,#67e8f9,#c4b5fd);color:#081423}body:not(.accessible) .primary:disabled{background:#29384e;color:#a6b7cf;border-color:#405777}
+body:not(.accessible) :is(.tag,.profile-stat,.track-status b,.topic-tile span){background:#192c44;color:#8aeafa;border:1px solid #3c597b}
+body:not(.accessible) :is(.coach-metrics li,.coach-hints:has(ol),.lab,.studio-note,.studio-block,.studio-bars,.trace-state div,.bubble,.bubble.user,.chat-context,.feedback){background:#18283d;color:#e6f0ff;border-color:#405777}
+body:not(.accessible) .feedback.wrong{background:#392638;color:#ffd0ce;border-color:#fb7185}body:not(.accessible) .feedback:not(.wrong){border-color:#34d399}body:not(.accessible) .option.answer-correct span{background:#174438;color:#d1fae5;border-color:#34d399}body:not(.accessible) .option.answer-wrong input:checked+span{background:#4b2634;color:#ffe0e0;border-color:#fb7185}
+body:not(.accessible) .track,body:not(.accessible) .topic-tile{background:linear-gradient(145deg,#1b3652,#17243b);border:1px solid #3d6486}body:not(.accessible) .track.medium{background:linear-gradient(145deg,#382b60,#1d2443)}body:not(.accessible) .track.hard{background:linear-gradient(145deg,#16464e,#172b40)}body:not(.accessible) :is(.track,.topic-tile):hover{border-color:#52e4f4;box-shadow:0 0 18px #22d3ee25}
+body:not(.accessible) :is(.code,.editor,.trace-code,.studio-editor,.bubble pre,pre){background:#0a1322;color:#eef5ff;opacity:1;border-color:#354b67}body:not(.accessible) :is(.code code,.trace-line code,.bubble code,pre code){color:#eef5ff;opacity:1}body:not(.accessible) .filetab{background:#1b2b43;color:#d7e6fa;border-color:#405777}body:not(.accessible) .trace-line.current{background:#243752;border-color:#22d3ee}body:not(.accessible) .trace-line span{color:#a9bdd7}
+body:not(.accessible) select{color-scheme:dark!important;background-color:#18283d!important;color:#f3f8ff!important}body:not(.accessible) select :is(option,optgroup){background:#18283d!important;color:#f3f8ff!important}body:not(.accessible) select option:checked{background:#24516b!important;color:#fff!important}body.accessible select,body.accessible option{color-scheme:dark;background:#080808!important;color:#fff!important}
+body:not(.accessible) :is(button,a,input,select,textarea,summary):focus-visible{outline:2px solid #5ce6f4;outline-offset:3px}body:not(.accessible) dialog::backdrop{background:#050a14c9;backdrop-filter:blur(4px)}body:not(.accessible) a{color:#67e8f9}body:not(.accessible) .studio-tile progress,body:not(.accessible) #advancedPage progress{accent-color:#22d3ee}
+@media(max-width:600px){.hero .dojo-symbol{width:6.5rem;right:3%;opacity:.75}.hero .intro{max-width:74%}.brand{font-size:1rem}}
+
+/* Articulated SVG rig: every part moves independently. */
+.bit-avatar{display:block;width:100%;height:auto;overflow:visible;isolation:isolate}
+.bit-avatar g{transform-box:view-box}
+.bit-body{transform-origin:139px 296px;animation:bit-breathe 3.8s ease-in-out infinite}
+.bit-tail{transform-origin:100px 243px;animation:bit-tail 2.9s ease-in-out infinite}
+.bit-head{transform-origin:132px 168px;animation:bit-head 5.4s ease-in-out infinite}
+.bit-ear-left{transform-origin:90px 82px;animation:bit-ear-l 6.4s ease-in-out infinite}
+.bit-ear-right{transform-origin:176px 82px;animation:bit-ear-r 6.4s ease-in-out .35s infinite}
+.bit-ribbon{transform-origin:75px 100px;animation:bit-ribbon 2.6s ease-in-out infinite}
+.bit-eye{transform-box:fill-box!important;transform-origin:center;animation:bit-blink 5.2s ease-in-out infinite}
+.bit-arm-right{transform-origin:175px 180px;animation:bit-arm 3.8s ease-in-out infinite}
+.bit-arm-left{transform-origin:91px 177px;animation:bit-arm-l 4.2s ease-in-out infinite}
+.bit-hologram{transform-origin:240px 148px;animation:bit-orb 2.8s ease-in-out infinite;filter:drop-shadow(0 0 4px #35e9ff)}
+.bit-spark{transform-origin:240px 100px;animation:bit-spark 2.3s ease-in-out infinite}
+.bit-zzz{animation:bit-zzz 2.8s ease-in-out infinite}
+.bit-avatar[data-byte-pose=happy] .bit-body{animation:bit-jump .8s cubic-bezier(.2,.7,.3,1) 3,bit-breathe 3.8s 2.4s ease-in-out infinite}
+.bit-avatar[data-byte-pose=happy] .bit-tail{animation-duration:.8s}
+.bit-avatar[data-byte-pose=thinking] .bit-head{animation:bit-think 3.8s ease-in-out infinite}
+.bit-avatar[data-byte-pose=sad] .bit-head{animation:bit-sad 2.4s ease-in-out infinite}
+.bit-avatar[data-byte-pose=sad] .bit-ear-left,.bit-avatar[data-byte-pose=sad] .bit-ear-right{animation:none;transform:rotate(-8deg)}
+.bit-avatar[data-byte-pose=sleeping] .bit-body{animation-duration:5s}
+.bit-avatar[data-byte-pose=sleeping] .bit-head{animation:bit-nod 4s ease-in-out infinite}
+.bit-avatar[data-byte-pose=front] .bit-arm-right{animation:bit-wave 2.3s ease-in-out 2,bit-arm 3.8s 4.6s ease-in-out infinite}
+.bit-avatar[data-byte-pose=navigating] .bit-head{animation:bit-search 2.8s ease-in-out infinite}
+.bit-avatar[data-byte-pose=study] .bit-hologram{animation-duration:1.8s}
+@keyframes bit-breathe{0%,100%{transform:scale(1,1)}50%{transform:scale(1.012,1.025)}}
+@keyframes bit-tail{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(8deg)}}
+@keyframes bit-head{0%,100%{transform:rotate(-1.5deg)}50%{transform:rotate(2deg) translateY(-1px)}}
+@keyframes bit-ear-l{0%,75%,100%{transform:rotate(0)}80%{transform:rotate(-9deg)}86%{transform:rotate(3deg)}92%{transform:rotate(-3deg)}}
+@keyframes bit-ear-r{0%,75%,100%{transform:rotate(0)}80%{transform:rotate(8deg)}86%{transform:rotate(-3deg)}}
+@keyframes bit-ribbon{0%,100%{transform:rotate(-3deg) scaleX(.96)}50%{transform:rotate(7deg) scaleX(1.05)}}
+@keyframes bit-blink{0%,43%,48%,92%,97%,100%{transform:scaleY(1)}45.5%,94.5%{transform:scaleY(.07)}}
+@keyframes bit-arm{0%,100%{transform:rotate(0)}50%{transform:rotate(-4deg)}}
+@keyframes bit-arm-l{0%,100%{transform:rotate(0)}50%{transform:rotate(3deg)}}
+@keyframes bit-wave{0%,100%{transform:rotate(0)}25%,75%{transform:rotate(-21deg)}50%{transform:rotate(-7deg)}}
+@keyframes bit-orb{0%,100%{transform:translateY(0) rotate(-3deg);opacity:.85}50%{transform:translateY(-7px) rotate(3deg);opacity:1}}
+@keyframes bit-spark{0%,100%{transform:scale(.9);opacity:.7}50%{transform:scale(1.1);opacity:1}}
+@keyframes bit-zzz{0%{transform:translate(0,8px);opacity:.15}50%{opacity:1}100%{transform:translate(5px,-13px);opacity:.1}}
+@keyframes bit-jump{0%,100%{transform:translateY(0) scale(1)}22%{transform:translateY(2px) scale(1.05,.96)}55%{transform:translateY(-12px) scale(.98,1.03)}}
+@keyframes bit-think{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(5deg) translateY(1px)}}
+@keyframes bit-sad{0%,100%{transform:rotate(-4deg) translateY(3px)}50%{transform:rotate(-8deg) translateY(5px)}}
+@keyframes bit-nod{0%,100%{transform:rotate(-3deg)}50%{transform:rotate(4deg) translateY(4px)}}
+@keyframes bit-search{0%,100%{transform:rotate(-6deg)}50%{transform:rotate(6deg)}}
+.dojo-feature>div:has(.bit-avatar){width:clamp(7rem,15vw,11rem);flex:none}.intro-byte{width:min(11rem,48vw)}
+#dojoMascot .dojo-feature>div:has(.bit-avatar){width:clamp(10rem,24vw,17rem)}
+.hero .dojo-symbol{top:50%;bottom:auto;transform:translateY(-50%);width:clamp(8rem,20vw,13.5rem)}
+.bit-feedback-avatar{display:block;float:right;width:5.4rem;margin:0 0 .3rem .6rem}.feedback:has(.bit-feedback-avatar){display:flow-root}
+.bit-chat-avatar{width:4.2rem;flex:none;align-self:center}.chat-head:has(.bit-chat-avatar){align-items:center}
+@media(max-width:600px){.hero .dojo-symbol{width:6.6rem;right:2%;opacity:1}.dojo-feature>div:has(.bit-avatar){width:7.5rem}.bit-feedback-avatar{width:4.2rem}}
+@media(prefers-reduced-motion:reduce){.bit-avatar *{animation:none!important}}
+
+/* Bit 3.2: each learning scene has its own motion and animated accessory. */
+.bit-scene-prop{transform-origin:240px 145px;filter:drop-shadow(0 0 3px #21d7e980);animation:bit-prop-hover 3.2s ease-in-out infinite;pointer-events:none}
+.bit-studio-guide{float:right;width:clamp(5.8rem,12vw,8.5rem);margin:.15rem .2rem .5rem 1rem;pointer-events:none}
+.bit-studio-guide[hidden]{display:none!important}
+#studioBody{display:flow-root;min-width:0}
+.bit-practice-guide{width:4.6rem;flex:none;pointer-events:none}
+.qhead:has(.bit-practice-guide){align-items:center;gap:.6rem}
+.qhead .kicker{flex:1;min-width:0}
+.bit-topic-guide{float:right;width:6rem;margin:0 0 .7rem .7rem;pointer-events:none}
+.bit-avatar[data-bit-scene=hero] .bit-arm-right,.bit-avatar[data-bit-scene=welcome] .bit-arm-right{animation:bit-greet 4.8s ease-in-out infinite}
+.bit-avatar[data-bit-scene=hero] .bit-body{animation:bit-hero 4.8s ease-in-out infinite}
+.bit-avatar[data-bit-scene=wardrobe] .bit-body{animation:bit-model 6s ease-in-out infinite}
+.bit-avatar[data-bit-scene=wardrobe] .bit-arm-right{animation:bit-show 6s ease-in-out infinite}
+.bit-avatar[data-bit-scene=wardrobe] .bit-tail{animation-duration:2s}
+.bit-avatar[data-bit-scene=map] .bit-head{animation:bit-look 4s ease-in-out infinite}
+.bit-avatar[data-bit-scene=map] .bit-detail{animation:bit-route 3s linear infinite}
+.bit-avatar[data-bit-scene=visual] .bit-head{animation:bit-follow 3s ease-in-out infinite}
+.bit-avatar[data-bit-scene=visual] .bit-arm-right{animation:bit-point 3s ease-in-out infinite}
+.bit-avatar[data-bit-scene=visual] .bit-scene-prop{animation:bit-graph-turn 4s ease-in-out infinite}
+.bit-avatar[data-bit-scene=visual] .bit-node-a,.bit-avatar[data-bit-scene=visual] .bit-node-b,.bit-avatar[data-bit-scene=visual] .bit-node-c,.bit-avatar[data-bit-scene=chat-wait] .bit-node-a,.bit-avatar[data-bit-scene=chat-wait] .bit-node-b,.bit-avatar[data-bit-scene=chat-wait] .bit-node-c{animation:bit-node-pulse 1.5s ease-in-out infinite}
+.bit-avatar .bit-node-b{animation-delay:.2s!important}.bit-avatar .bit-node-c{animation-delay:.4s!important}
+.bit-avatar[data-bit-scene=code] .bit-arm-right{animation:bit-type-r .42s ease-in-out infinite}
+.bit-avatar[data-bit-scene=code] .bit-arm-left{animation:bit-type-l .42s ease-in-out .21s infinite}
+.bit-avatar[data-bit-scene=code] .bit-head{animation:bit-read 3.4s ease-in-out infinite}
+.bit-avatar[data-bit-scene=code] .bit-scene-prop{animation:none}.bit-cursor{animation:bit-cursor .9s steps(1,end) infinite}
+.bit-avatar[data-bit-scene=study] .bit-head,.bit-avatar[data-bit-scene=onboarding] .bit-head{animation:bit-read 4s ease-in-out infinite}
+.bit-avatar[data-bit-scene=study] .bit-arm-right,.bit-avatar[data-bit-scene=onboarding] .bit-arm-right{animation:bit-point 4s ease-in-out infinite}
+.bit-avatar[data-bit-scene=practice] .bit-head,.bit-avatar[data-bit-scene=challenge] .bit-head{animation:bit-puzzle 4.4s ease-in-out infinite}
+.bit-avatar[data-bit-scene=challenge] .bit-ear-left,.bit-avatar[data-bit-scene=practice] .bit-ear-left{animation-duration:2.8s}
+.bit-avatar[data-bit-scene=review] .bit-detail{transform-origin:235px 143px;animation:bit-card-flip 3.6s ease-in-out infinite}
+.bit-avatar[data-bit-scene=review] .bit-arm-right{animation:bit-show 3.6s ease-in-out infinite}
+.bit-avatar[data-bit-scene=exam] .bit-clock{transform-origin:240px 141px;animation:bit-clock 8s linear infinite}
+.bit-avatar[data-bit-scene=exam] .bit-head{animation:bit-exam 3.3s ease-in-out infinite}
+.bit-avatar[data-bit-scene=exam] .bit-tail{animation-duration:5s}
+.bit-avatar[data-bit-scene=game] .bit-arm-right{animation:bit-trophy 2.8s ease-in-out infinite}
+.bit-avatar[data-bit-scene=game] .bit-scene-prop{animation:bit-prize 2.8s ease-in-out infinite}
+.bit-avatar[data-bit-scene=game] .bit-body{animation:bit-victory 2.8s ease-in-out infinite}
+.bit-avatar[data-bit-scene=teacher] .bit-arm-right{animation:bit-point 4.6s ease-in-out infinite}
+.bit-avatar[data-bit-scene=teacher] .bit-head{animation:bit-explain 4.6s ease-in-out infinite}
+.bit-avatar[data-bit-scene=teacher] .bit-detail{animation:bit-chart 3s ease-in-out infinite}
+.bit-avatar[data-bit-scene=blocks] .bit-detail{animation:bit-build 2.7s ease-in-out infinite}
+.bit-avatar[data-bit-scene=blocks] .bit-arm-right{animation:bit-build-arm 2.7s ease-in-out infinite}
+.bit-avatar[data-bit-scene=tutor] .bit-head,.bit-avatar[data-bit-scene=chat-reply] .bit-head{animation:bit-explain 2.8s ease-in-out infinite}
+.bit-avatar[data-bit-scene=chat-reply] .bit-arm-right{animation:bit-explain-arm 2.8s ease-in-out infinite}
+.bit-avatar[data-bit-scene=chat-wait] .bit-head{animation:bit-puzzle 2s ease-in-out infinite}
+.bit-avatar[data-bit-scene=chat-wait] .bit-arm-left{animation:bit-think-hand 2s ease-in-out infinite}
+.bit-avatar[data-bit-scene=chat-error] .bit-body,.bit-avatar[data-bit-scene=retry] .bit-body{animation:bit-reassure 3s ease-in-out infinite}
+.bit-avatar[data-bit-scene=retry] .bit-arm-right{animation:bit-encourage 3s ease-in-out infinite}
+.bit-avatar[data-bit-scene=success] .bit-arm-right,.bit-avatar[data-bit-scene=success] .bit-arm-left{animation:bit-cheer .8s ease-in-out 3}
+@keyframes bit-prop-hover{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+@keyframes bit-greet{0%,16%,76%,100%{transform:rotate(0)}24%,48%{transform:rotate(-27deg)}36%,60%{transform:rotate(-9deg)}}
+@keyframes bit-hero{0%,100%{transform:scale(1)}50%{transform:translateY(-3px) scale(1.015)}}
+@keyframes bit-model{0%,100%{transform:scale(1) rotate(0)}25%{transform:rotate(-3deg) scaleX(.98)}75%{transform:rotate(3deg) scaleX(.98)}}
+@keyframes bit-show{0%,100%{transform:rotate(0)}50%{transform:rotate(-14deg)}}
+@keyframes bit-look{0%,100%{transform:rotate(-5deg)}35%,65%{transform:rotate(7deg)}}
+@keyframes bit-route{to{stroke-dashoffset:-32}}
+@keyframes bit-follow{0%,100%{transform:rotate(0)}30%{transform:rotate(6deg)}65%{transform:rotate(2deg) translateY(2px)}}
+@keyframes bit-point{0%,100%{transform:rotate(0)}35%,65%{transform:rotate(-12deg)}}
+@keyframes bit-graph-turn{0%,100%{transform:translateY(0) rotate(-7deg)}50%{transform:translateY(-8px) rotate(7deg)}}
+@keyframes bit-node-pulse{0%,100%{opacity:.35}50%{opacity:1;filter:drop-shadow(0 0 4px #6ee7ff)}}
+@keyframes bit-type-r{0%,100%{transform:rotate(1deg)}50%{transform:rotate(-8deg) translateY(2px)}}
+@keyframes bit-type-l{0%,100%{transform:rotate(0)}50%{transform:rotate(-8deg) translateY(-2px)}}
+@keyframes bit-cursor{0%,49%{opacity:1}50%,100%{opacity:0}}
+@keyframes bit-read{0%,100%{transform:rotate(0)}45%{transform:rotate(6deg) translateY(4px)}75%{transform:rotate(2deg) translateY(2px)}}
+@keyframes bit-puzzle{0%,100%{transform:rotate(-5deg)}30%{transform:rotate(9deg)}65%{transform:rotate(4deg) translateY(3px)}}
+@keyframes bit-card-flip{0%,20%,100%{transform:rotate(0) translate(0)}45%{transform:rotate(-13deg) translate(-8px,-5px)}70%{transform:rotate(5deg) translate(3px,0)}}
+@keyframes bit-clock{to{transform:rotate(360deg)}}
+@keyframes bit-exam{0%,100%{transform:rotate(0)}40%{transform:rotate(5deg)}70%{transform:translateY(-2px)}}
+@keyframes bit-trophy{0%,100%{transform:rotate(0)}25%,55%{transform:rotate(-23deg)}}
+@keyframes bit-prize{0%,100%{transform:translateY(0)}25%,55%{transform:translateY(-17px) rotate(4deg)}}
+@keyframes bit-victory{0%,100%{transform:translateY(0)}25%{transform:translateY(-7px)}50%{transform:translateY(0)}65%{transform:translateY(-3px)}}
+@keyframes bit-explain{0%,100%{transform:rotate(0)}25%{transform:rotate(4deg) translateY(2px)}50%{transform:rotate(-2deg)}75%{transform:rotate(4deg) translateY(2px)}}
+@keyframes bit-explain-arm{0%,100%{transform:rotate(0)}30%{transform:rotate(-13deg)}60%{transform:rotate(-4deg)}}
+@keyframes bit-chart{0%,100%{opacity:.5}50%{opacity:1}}
+@keyframes bit-build{0%,100%{transform:translateY(0)}40%{transform:translateY(-8px)}70%{transform:translateY(2px)}}
+@keyframes bit-build-arm{0%,100%{transform:rotate(0)}40%{transform:rotate(-15deg)}70%{transform:rotate(5deg)}}
+@keyframes bit-think-hand{0%,100%{transform:rotate(0)}50%{transform:rotate(-18deg)}}
+@keyframes bit-reassure{0%,100%{transform:scale(1)}50%{transform:scale(1.012,1.025) rotate(-2deg)}}
+@keyframes bit-encourage{0%,100%{transform:rotate(0)}50%{transform:rotate(-9deg)}}
+@keyframes bit-cheer{0%,100%{transform:rotate(0)}50%{transform:rotate(-18deg)}}
+@media(max-width:600px){.bit-studio-guide{width:5rem;margin-left:.45rem}.bit-practice-guide{width:3.5rem}.bit-topic-guide{width:4.6rem}}
+@media(prefers-reduced-motion:reduce){.bit-avatar *{animation:none!important}}
+
+/* Bit 3.3: the joint director owns these transforms, not the older CSS cycles. */
+.bit-rig-ready :is(.bit-body,.bit-head,.bit-tail,.bit-ear-left,.bit-ear-right,.bit-ribbon,.bit-scene-prop){animation:none!important;transform-origin:0 0!important;transform-box:view-box!important}
+.bit-articulated .bit-joint-arm,.bit-articulated .bit-joint-leg,.bit-articulated .bit-joint-elbow,.bit-articulated .bit-joint-knee{transform-origin:0 0;transform-box:view-box}
+.bit-rig-ready .bit-mouth-talk,.bit-rig-ready .bit-mouth-rest{transition:opacity 70ms linear}
+.bit-studio-guide{width:clamp(7rem,15vw,10.5rem)}
+@media(max-width:600px){.bit-studio-guide{width:5.6rem}.bit-rig-ready .bit-mouth-talk,.bit-rig-ready .bit-mouth-rest{transition:none}}
+@media(prefers-reduced-motion:reduce){.bit-rig-ready *{transition:none!important;animation:none!important}}

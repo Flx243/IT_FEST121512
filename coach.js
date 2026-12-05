@@ -1,4 +1,4 @@
-﻿'use strict';
+'use strict';
 
 // The two hints deliberately stop before the answer. Each row follows the bank's stable question ID.
 const hints = {

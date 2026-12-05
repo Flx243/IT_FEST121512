@@ -1,5 +1,5 @@
-﻿function snippet(id, lang, options) {
-  if (questions[id]?.display) return questions[id].display;
+function snippet(id, lang, options) {
+  if (questions[id]?.display) return card(id).display;
   if (id < 3) return lessonCode(id, lang, options);
   const colors = options.map(s=>JSON.stringify(s)).join(', ');
   const examples = [

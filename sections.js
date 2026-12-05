@@ -1,4 +1,4 @@
-﻿const localized=(ru,en,kk)=>[ru,en,kk];
+const localized=(ru,en,kk)=>[ru,en,kk];
 const courseSections={easy:[],medium:[],hard:[]};
 const courseTracks={};
 function courseTask(name, question, data, answer, alternatives, explanation){
